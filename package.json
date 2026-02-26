@@ -1,0 +1,11 @@
+{
+  "name": "hcue-api",
+  "version": "1.0.0",
+  "main": "api/hcue.js",
+  "scripts": {
+    "start": "node api/hcue.js"
+  },
+  "dependencies": {
+    "@vercel/postgres": "latest"
+  }
+}
