@@ -2,7 +2,8 @@
   "version": 2,
   "functions": {
     "api/hcue.js": {
-      "runtime": "nodejs20.x"
+      "memory": 256,
+      "maxDuration": 10
     }
   }
 }
